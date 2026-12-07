@@ -1,5 +1,5 @@
 // Package secretsmanager provides instance-scoped, context-aware Secrets Manager
-// clients using AWS SDK for Go v2. The legacy parent package remains unchanged.
+// clients using AWS SDK for Go v2.
 package secretsmanager
 
 import (
